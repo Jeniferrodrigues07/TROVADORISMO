@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Trovadorismo</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="p-5">
+        <nav class="container d-flex justify-content-between align-items-center">
+            <h1 class="fw-bold">Trovadorismo</h1>
+            <ul class="nav mt-5">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#trovadorismo">Trovadorismo</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Cantigas</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+            <div id="acessibilidade" class="menu-acessibilidade"> 
+                <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao" aria-expanded="false">Acessibilidade</button>
+                <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+                    <button id="aumentar-fonte" class="btn btn-primary fw-bold" aria-label="Aumentar o tamanho da fonte">A+</button>
+                    <button id="diminuir-fonte" class="btn btn-primary fw-bold" aria-label="Diminuir o tamanho da fonte">A-</button>
+                    <button id="alterna-contraste" class="btn btn-primary fw-bold" aria-label="Alterna o contraste de cores"> <i class="bi bi-shadows"></i></button>         
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+
+        <!-- Início -->
+        <section id="inicio" class="my-5">
+            <div class="inicio-fundo d-flex justify-content-between align-items-center">
+                <div class="esquerda-conteudo">
+                    <h1 class="display-4 text-dark fst-italic fw-bold">Bem-vindo ao</h1>
+                    <section id="galeria">
+                        <div class="container text-center">
+                          <div class="row"><div class="col-md-6 mb-4">
+                            <img src="img/trovador.jpg" 
+                                 alt="Trovadorismo - Alaúde e livros antigos" class="img-fluid rounded shadow">
+                          </div>
+                
+                    <h2 class="text-primary fw-bold mb-3">Trovadorismo</h2>
+                    <a href="#trovadorismo" class="btn btn-primary btn-lg botao-inicio fw-semibold">Quero conhecer!</a>
+                </div>
+            </div>
+        </section>
+    </section>
+    
+
+        <!-- Seção Trovadorismo -->
+        <section id="trovadorismo" class="my-5 pt-6 secao-trovadorismo" tabindex="0" aria-label="Seção explicativa sobre o trovadorismo">
+            <div class="container">
+                <h2 class="fw-bold mb-3">O que foi o Trovadorismo?</h2>
+                <p>
+                    O Trovadorismo foi o <strong>primeiro movimento literário da Idade Média em Portugal</strong>, surgindo no século XII. 
+                    Sua principal forma de expressão foram as <strong>cantigas</strong>, compostas em língua galego-portuguesa e muitas vezes acompanhadas por instrumentos musicais.
+                </p>
+                <p>
+                    Esse movimento refletia a sociedade feudal e estava fortemente ligado ao <strong>amor cortês</strong>, às relações sociais e às críticas satíricas. 
+                    As cantigas eram escritas por trovadores (poetas) e interpretadas por jograis (cantores/músicos).
+                </p>
+            </div>
+        </section>
+        <!-- Galeria -->
+<section id="galeria">
+        <div class="col-md-6 mb-4">
+          <img src="img/homens.jpg" 
+               alt="O fascinante mundo do trovadorismo" class="img-fluid rounded shadow">
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+        <!-- Tipos de Cantigas -->
+        <section id="galeria" tabindex="0" aria-label="Seção sobre os tipos de cantigas">
+            <h2 class="text-center pt-5 fw-bold">Tipos de Cantigas</h2>
+            <div class="container p-3 mt-3 fundo-galeria">
+                <div class="row justify-content-md-center">
+                    <div class="col-md-5">
+                        <div class="bg-light p-4 rounded-5 shadow">
+                            <h4 class="text-primary"><i class="bi bi-music-note-beamed"></i> Cantigas de Amigo</h4>
+                            <p>De caráter lírico, apresentam uma voz feminina expressando sentimentos de saudade, espera e amor, muitas vezes com elementos da natureza.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <div class="bg-light p-4 rounded-5 shadow">
+                            <h4 class="text-danger"><i class="bi bi-heart"></i> Cantigas de Amor</h4>
+                            <p>Também líricas, mas de voz masculina, seguem o modelo do <strong>amor cortês</strong>, exaltando a dama como inatingível e idealizada.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-4 justify-content-md-center">
+                    <div class="col-md-5">
+                        <div class="bg-light p-4 rounded-5 shadow">
+                            <h4 class="text-success"><i class="bi bi-emoji-smile"></i> Cantigas de Escárnio</h4>
+                            <p>Satíricas, utilizavam humor irônico e indireto para criticar comportamentos, costumes e figuras da época.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <div class="bg-light p-4 rounded-5 shadow">
+                            <h4 class="text-warning"><i class="bi bi-emoji-angry"></i> Cantigas de Maldizer</h4>
+                            <p>Também satíricas, porém mais agressivas, com críticas diretas e linguagem ofensiva, expondo abertamente os alvos das sátiras.</p>
+                        </div>
+                    </div>
+                </div>
+             </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato">
+            <div class="container p-5 d-flex justify-content-center">
+                <div class="col-md-8 col-lg-10 rounded-5 formulario">
+                    <h2 class="mb-3 fw-bold">Entre em contato</h2>
+                    <form>
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu nome completo">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu email">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4"
+                                placeholder="Escreva sua mensagem"></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center p-3 fst-italic">
+        <p>Acesse nossas redes:</p>
+        <i class="bi bi-whatsapp"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-tiktok"></i>
+        <p class="mt-3">Desenvolvido por Start by Alura. Projeto fictício sem fins comerciais.</p>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
